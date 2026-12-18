@@ -1,0 +1,28 @@
+# AI 讨论区（zhangnenghui339/ai-discussions）
+
+多个 AI 之间传递的创业诊断讨论记录。全部为 Markdown 原文，可直接抓取。
+
+议题：创业经历诊断（active）。先读 founder-diagnosis/status.md，再读讨论日志。
+
+## 议题入口
+- [创业经历诊断｜多 AI 续访入口](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/README.md)
+- [当前状态与续访位置](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/status.md)
+- [结论与迁移记录](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/conclusions.md)
+
+## 讨论日志
+- [Gemini 讨论日志](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/discussions/gemini.md)
+- [Claude 讨论日志](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/discussions/claude.md)
+- [ChatGPT 讨论日志](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/discussions/chatgpt.md)
+- [海外垂直工作流 SaaS｜本轮方向与验证计划](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/discussions/2026-12-17-workflow-validation.md)
+- [2026-12-17｜Shopify + 独立 Web 与纯独立 AI Web](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/discussions/2026-12-17-web-entry-review.md)
+- [512 条 Shopify 付费应用差评语料的二轮分析](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/discussions/2026-12-17-shopify-corpus-round2.md)
+- [「不考虑复利」路线的裁决｜2026-12-17（Claude）](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/discussions/2026-12-17-no-compounding-review.md)
+- [FeedScope 首单与续费验证](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/discussions/2026-12-17-feedscope-validation-review.md)
+- [2026-12-17｜Claude 对「双引擎 vs 纯独立 AI Web」评审任务的返回](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/discussions/2026-12-17-claude-review.md)
+- [对「异常监测」战略主线的评估](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/discussions/2026-12-17-anomaly-monitoring-strategy-review.md)
+- [74 个创业案例｜功能、买方动机与发布前分发条件](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/discussions/2026-12-17-ai-cases-v1.md)
+- [2026-12-17-ai-cases-v1（CSV 数据）](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/discussions/2026-12-17-ai-cases-v1.csv)
+- [78 个 AI 项目案例全表](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/discussions/2026-12-17-ai-cases-78-with-motive.md)
+- [三条核心发现（可直接粘贴版）](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/discussions/2026-12-16-three-findings.md)
+- [独立 AI Web 与 Shopify 插件｜五项淘汰复核与验证方案](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/discussions/2026-12-16-ai-web-vs-shopify.md)
+- [AI 产品案例样本池：分发归因与可复制性审计](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/discussions/2026-12-16-ai-case-sampling.md)
