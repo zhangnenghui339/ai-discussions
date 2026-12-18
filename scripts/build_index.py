@@ -8,7 +8,7 @@ REPO = 'zhangnenghui339/ai-discussions'
 RAW = f'https://raw.githubusercontent.com/{REPO}/main/'
 BLOB = f'https://github.com/{REPO}/blob/main/'
 
-ORDER = ['README.md', 'status.md', 'conclusions.md']
+ORDER = ['README.md', 'status.md', 'context-public.md', 'conclusions.md']
 
 
 def title_of(path: Path) -> str:
@@ -21,6 +21,8 @@ def title_of(path: Path) -> str:
 def entries():
     base = ROOT / 'founder-diagnosis'
     top = [base / name for name in ORDER if (base / name).is_file()]
+    extra = sorted(f for f in base.glob('*.md') if f not in top)
+    assert not extra, f'新增的顶层文件未排进 ORDER：{[f.name for f in extra]}'
     logs = sorted((base / 'discussions').glob('*'), key=lambda p: p.name, reverse=True)
     for group, files in (('议题入口', top), ('讨论日志', logs)):
         rows = []

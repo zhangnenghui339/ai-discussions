@@ -7,6 +7,7 @@
 ## 议题入口
 - [创业经历诊断｜多 AI 续访入口](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/README.md)
 - [当前状态与续访位置](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/status.md)
+- [创业经历诊断｜跨 AI 交接与续访底稿](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/context-public.md)
 - [结论与迁移记录](https://raw.githubusercontent.com/zhangnenghui339/ai-discussions/main/founder-diagnosis/conclusions.md)
 
 ## 讨论日志

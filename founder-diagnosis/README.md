@@ -12,7 +12,7 @@
 
 ## 读取顺序
 1. [status.md](status.md)：最新进度与续访位置，优先于旧快照。
-2. `context.md`（完整交接底稿：历史问答、个人能力、约束、偏好、待验证盲点）**不在公开版中**——它含个人财务与完整履历事实，按隐私边界保留在私有仓库。本人会在需要时单独提供。公开版请改以 `status.md` 与各讨论日志为准。
+2. [context-public.md](context-public.md)：交接底稿的**公开脱敏版**（历史问答、个人能力、约束、偏好、待验证盲点；个人财务数值已删除）。原件 `context.md` 保留在私有仓库。
 3. [discussions/chatgpt.md](discussions/chatgpt.md)：ChatGPT 历史交接与原始对话片段。
 4. [discussions/gemini.md](discussions/gemini.md)：Gemini 独立诊断与续访记录（2026-12-16 起）。
 5. [discussions/claude.md](discussions/claude.md)：Claude 独立诊断、对前述各 AI 的交叉评审与第 36–38 问记录（2026-12-16 起）。
